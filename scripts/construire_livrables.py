@@ -38,9 +38,7 @@ def _copier_txt(src: Path, dst: Path, equipe: str):
 
 def _lien_github(racine: Path, nom: str, livrable: int):
     lignes = [DEPOT] + ([TAGS[livrable]] if livrable in TAGS else [])
-    (racine / f"{nom}_LienGitHub.txt").write_text("
-".join(lignes) + "
-", encoding="utf-8")
+    (racine / f"{nom}_LienGitHub.txt").write_text("\n".join(lignes) + "\n", encoding="utf-8")
 
 
 def livrable1(equipe: str, racine: Path):
