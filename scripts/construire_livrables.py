@@ -16,7 +16,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEPOT = "https://github.com/abdoerri/maintidoc"
+DEPOT = "https://github.com/ERRIABDO27/maintidoc"
 TAGS = {2: "v0.2-L2"}
 sys.path.insert(0, str(ROOT / "scripts"))
 from construire_rapport import convertir  # noqa: E402

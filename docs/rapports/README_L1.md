@@ -17,7 +17,7 @@ cible et les risques.
 | Élément | Contenu |
 |---|---|
 | `L1_MaintiDoc_NOMEQUIPE_Rapport.pdf` | Rapport complet : cadrage, corpus, architecture, flux, risques, planning |
-| `L1_MaintiDoc_NOMEQUIPE_LienGitHub.txt` | URL du dépôt GitHub de l'équipe : https://github.com/abdoerri/maintidoc |
+| `L1_MaintiDoc_NOMEQUIPE_LienGitHub.txt` | URL du dépôt GitHub de l'équipe : https://github.com/ERRIABDO27/maintidoc |
 | `README.md` | Ce fichier |
 | `L1_MaintiDoc_NOMEQUIPE_Corpus/` | `inventaire.csv` (41 documents), `prompts_corpus.md`, `documents/famille_1/` (pompes), `documents/famille_2/` (compresseurs), `images/` (photos) |
 
@@ -31,7 +31,7 @@ cible et les risques.
 
 ## Structure du dépôt
 
-Dépôt GitHub (public) : https://github.com/abdoerri/maintidoc
+Dépôt GitHub (public) : https://github.com/ERRIABDO27/maintidoc
 
 ```
 maintidoc/

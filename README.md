@@ -2,7 +2,7 @@
 
 Projet EMSI 2026, module « IA générative multimodale » · Équipe **NOMEQUIPE** (Abderrahman ERRITOUNI, Yassin EL HAMZAOUI).
 
-Dépôt : https://github.com/abdoerri/maintidoc · version rendue du livrable 2 : tag `v0.2-L2`.
+Dépôt : https://github.com/ERRIABDO27/maintidoc · version rendue du livrable 2 : tag `v0.2-L2`.
 
 **État : livrable 2 (RAG multimodal).** Le pipeline couvre l'ingestion des PDF (texte, tableaux, figures, OCR des
 scans) et une double indexation dans Qdrant, avec BGE-M3 pour le texte et SigLIP 2 pour les images. La recherche
@@ -22,7 +22,7 @@ documents fictifs, voir `corpus/inventaire.csv`).
 ## 2. Installation
 
 ```powershell
-git clone https://github.com/abdoerri/maintidoc.git
+git clone https://github.com/ERRIABDO27/maintidoc.git
 cd maintidoc
 git checkout v0.2-L2
 py -3.11 -m venv .venv
