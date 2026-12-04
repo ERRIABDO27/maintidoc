@@ -1,0 +1,27 @@
+%% nom: flux_requete
+sequenceDiagram
+  autonumber
+  actor T as Technicien
+  participant UI as Streamlit
+  participant API as FastAPI
+  participant G as LangGraph
+  participant R as Recherche
+  participant Q as Qdrant
+  participant V as VLM
+  participant C as Vérification
+  T->>UI: question + photo
+  UI->>API: POST /ask (jeton)
+  API->>API: C1 identité → groupes
+  API->>G: requête + groupes
+  G->>V: décrire la photo
+  V-->>G: équipement, voyant, afficheur
+  G->>R: question + description + groupes
+  R->>Q: C2 recherche filtrée par groupes
+  Q-->>R: passages + figures autorisés
+  R-->>G: top-k fusionné (RRF) + reranké
+  G->>V: rédiger la réponse (sources = données)
+  V-->>G: JSON
+  G->>C: C4 citations récupérées ? soutenues ?
+  C-->>G: OK / à corriger / abstention
+  G-->>API: réponse sourcée ou clarification
+  API-->>UI: JSON + liens vers pages (C3)

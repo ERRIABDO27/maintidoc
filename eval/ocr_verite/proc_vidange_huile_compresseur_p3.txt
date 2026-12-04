@@ -1,0 +1,9 @@
+Service maintenance – Site industriel de démonstration
+Réf. proc_vidange_huile_compresseur – v1.0 (2023-02)
+Vidange d'huile compresseurs AV (scannée)
+Page 3 / 3
+Document synthétique – projet pédagogique MaintiDoc – EMSI 2026
+Traçabilité
+• Noter les heures compteur et la quantité d'huile dans l'ordre de travail.
+• Remettre à zéro le compteur « huile » dans le Logik-2.
+• Éliminer l'huile et le filtre usagés dans la filière déchets dangereux.

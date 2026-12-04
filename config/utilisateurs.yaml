@@ -1,0 +1,12 @@
+# Utilisateurs fictifs de démonstration et leurs groupes d'accès.
+# Les groupes correspondent à la colonne groupe_acces de corpus/inventaire.csv.
+utilisateurs:
+  tech_pompes:
+    nom: Technicien pompes (fictif)
+    groupes: [techniciens_pompes]
+  tech_comp:
+    nom: Technicien compresseurs (fictif)
+    groupes: [techniciens_compresseurs]
+  resp_maint:
+    nom: Responsable maintenance (fictif)
+    groupes: [responsables]

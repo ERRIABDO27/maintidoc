@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie le voyant orange clignotant de la pompe A ?,,tech_pompes,manuel_pompe_a p.8 ; manuel_pompe_a p.9 ; codes_alarme_pompes p.1 ; codes_alarme_pompes p.2,texte
+Q02,Quel est le couple de serrage du bouchon de vidange du palier de la pompe CP-50 ?,,tech_pompes,proc_vidange_a_v2 p.3,contradictoire
+Q03,Quelle huile mettre dans le palier de la pompe A et tous les combien faire la vidange ?,,tech_pompes,proc_vidange_a_v2 p.1 ; proc_vidange_a_v2 p.3 ; manuel_pompe_a p.10,contradictoire
+Q04,Peut-on nettoyer la cartouche du filtre à air du compresseur à la soufflette ?,,tech_comp,proc_remplacement_filtre_air_v2 p.1 ; proc_remplacement_filtre_air_v2 p.2 ; proc_remplacement_filtre_air_v2 p.3,contradictoire
+Q05,Comment purger le séparateur du compresseur B ?,,tech_comp,proc_purge_separateur_b p.1 ; proc_purge_separateur_b p.2 ; proc_purge_separateur_b p.3,texte
+Q06,Que signifie le code C-01 sur un compresseur ?,,tech_comp,codes_alarme_compresseurs p.1 ; manuel_compresseur_a p.8 ; manuel_compresseur_b p.8,texte
+Q07,Où se trouve le bouchon de vidange du palier sur la vue éclatée de la pompe ?,,tech_pompes,manuel_pompe_a p.4 ; manuel_pompe_b p.4 ; proc_vidange_a_v2 p.2,visuel
+Q08,Quelle est la plage de débit admissible de la pompe CP-50 sur sa courbe caractéristique ?,,tech_pompes,manuel_pompe_a p.5,visuel
+Q09,Quels sont les symptômes de la cavitation sur une pompe centrifuge ?,,tech_pompes,note_technique_cavitation p.1 ; note_technique_cavitation p.2,texte_scanne
+Q10,Le voyant orange clignote : que dois-je faire ?,,resp_maint,codes_alarme_pompes p.2 ; codes_alarme_compresseurs p.2 ; manuel_pompe_a p.8 ; manuel_pompe_b p.8 ; manuel_compresseur_a p.7 ; manuel_compresseur_b p.7,ambigu
+Q11,Un pic à deux fois la fréquence de rotation sur le spectre vibratoire indique quel défaut ?,,tech_pompes,guide_diagnostic_vibrations p.2 ; guide_diagnostic_vibrations p.3,visuel
+Q12,Comment purger le séparateur du compresseur B ?,,tech_pompes,aucun (accès refusé),acces
+Q13,How long is the running-in period after installing the mechanical seal?,,tech_pompes,manual_pump_seal_en p.3,texte_anglais
+Q14,Que signifie ce voyant ?,photos/q_pompe_a_orange.jpg,tech_pompes,manuel_pompe_a p.8 ; manuel_pompe_a p.9 ; codes_alarme_pompes p.1 ; codes_alarme_pompes p.2,photo
+Q15,Le voyant rouge est allumé sur ce panneau : que faire ?,photos/q_pompe_b_rouge.jpg,tech_pompes,manuel_pompe_b p.8 ; manuel_pompe_b p.9 ; codes_alarme_pompes p.1 ; codes_alarme_pompes p.2,photo
+Q16,Que signifie ce voyant orange fixe ?,photos/q_comp_a_orange_fixe.jpg,tech_comp,manuel_compresseur_a p.7 ; manuel_compresseur_a p.8 ; codes_alarme_compresseurs p.1 ; codes_alarme_compresseurs p.2,photo
+Q17,Comment purger ce réservoir ?,photos/q_separateur.jpg,tech_comp,proc_purge_separateur_b p.2 ; proc_purge_separateur_b p.3,photo
+Q18,Quelles sont les caractéristiques de cet équipement ?,photos/q_plaque_pompe_a.jpg,tech_pompes,manuel_pompe_a p.1 ; manuel_pompe_a p.3,photo
+Q19,Voyant orange clignotant : de quoi s'agit-il ?,photos/q_voyant_orange_gros_plan.jpg,resp_maint,codes_alarme_pompes p.2 ; codes_alarme_compresseurs p.2 ; manuel_pompe_a p.8 ; manuel_pompe_b p.8 ; manuel_compresseur_a p.7 ; manuel_compresseur_b p.7,photo_ambigu
+Q20,Le compresseur affiche cette alarme : quelle en est la cause probable ?,photos/q_comp_b_orange_temp.jpg,tech_comp,manuel_compresseur_b p.8 ; codes_alarme_compresseurs p.1 ; schema_circuit_air_huile_b p.1,photo

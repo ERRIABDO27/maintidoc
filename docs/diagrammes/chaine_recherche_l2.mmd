@@ -1,0 +1,15 @@
+%% nom: chaine_recherche_l2
+flowchart TB
+  API["FastAPI POST /search<br/>(utilisateur : en-tête X-Utilisateur)"]
+  API -->|"groupes"| F["Filtre Qdrant<br/>groupe_acces ∈ groupes"]
+  API --> T["BGE-M3<br/>question → 1024 d"]
+  API --> S1["SigLIP 2 texte<br/>question → 768 d"]
+  API --> S2["SigLIP 2 image<br/>photo → 768 d"]
+  T --> QT[("Qdrant<br/>maintidoc_texte")]
+  S1 --> QI[("Qdrant<br/>maintidoc_images")]
+  S2 --> QI
+  F -.-> QT
+  F -.-> QI
+  QT -->|"top 20"| R["RRF pondérée (k = 60, poids 1 / 0,5 / 0,5)<br/>→ top 5 : document, page, type, extrait / miniature, score"]
+  QI -->|"2 × top 20"| R
+  R -->|"miniatures et pages : contrôle 403"| M[("MinIO + PostgreSQL")]

@@ -1,0 +1,24 @@
+Service maintenance – Site industriel de démonstration
+Réf. proc_vidange_a_v1 – v1 (2023-06)
+Procédure de vidange du palier pompe A (v1)
+Page 2 / 3
+Document synthétique – projet pédagogique MaintiDoc – EMSI 2026
+Déroulement
+• 1. Arrêter et consigner la pompe ; attendre le refroidissement du palier (< 40 °C).
+• 2. Placer le bac de rétention sous le bouchon de vidange (repère 5).
+• 3. Dévisser le bouchon de vidange et laisser s'écouler l'huile usagée pendant 10 minutes.
+• 4. Remplacer le joint cuivre du bouchon.
+• 5. Revisser le bouchon de vidange et le serrer au couple de 25 N·m.
+• 6. Remplir avec de l'huile ISO VG 46 jusqu'au milieu du voyant de niveau (environ 0,35 L).
+• 7. Déconsigner, démarrer la pompe et vérifier l'absence de fuite après 15 minutes.
+Paramètre
+Valeur
+Couple de serrage bouchon
+25 N·m
+Huile
+ISO VG 46
+Quantité
+0,35 L
+Périodicité
+2000 h / 6 mois
+Tableau 2.1 – Valeurs de référence (v1)

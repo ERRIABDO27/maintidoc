@@ -1,0 +1,10 @@
+source_id,titre,auteur_ou_organisation,type,date_publication,url,themes,consulte_le,verifie_par
+S1,Filtering,Qdrant,documentation,2025 (doc. en ligne Qdrant v1.16-1.17),https://qdrant.tech/documentation/search/filtering/,metadonnees_acces,2026-12-04,a_completer
+S2,Hybrid and Multi-Stage Queries,Qdrant,documentation,2025 (doc. en ligne Qdrant v1.16-1.17),https://qdrant.tech/documentation/search/hybrid-queries/,recherche_hybride ; fusion,2026-12-04,a_completer
+S3,Chunk large documents for RAG and vector search in Foundry IQ (Azure AI Search),Microsoft,documentation,2026-11,https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents,decoupage,2026-12-04,a_completer
+S4,Introducing Contextual Retrieval,Anthropic,rapport technique,2024-09,https://www.anthropic.com/research/contextual-retrieval,decoupage ; recherche_hybride,2026-12-04,a_completer
+S5,"M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation","Chen, Xiao, Zhang, Luo, Lian, Liu",article scientifique,2024-02,https://arxiv.org/abs/2402.03216,recherche_hybride ; embeddings,2026-12-04,a_completer
+S6,"SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features","Tschannen, Gritsenko, Wang et al. (Google DeepMind)",article scientifique,2025-02,https://arxiv.org/abs/2502.14786,recherche_multimodale,2026-12-04,a_completer
+S7,ColPali: Efficient Document Retrieval with Vision Language Models,"Faysse, Sibille, Wu, Omrani, Viaud, Hudelot, Colombo",article scientifique,2024-06,https://arxiv.org/abs/2407.01449,recherche_multimodale,2026-12-04,a_completer
+S8,Ragas: Automated Evaluation of Retrieval Augmented Generation,"Es, James, Espinosa-Anke, Schockaert",article scientifique,2023-09,https://arxiv.org/abs/2309.15217,evaluation,2026-12-04,a_completer
+S9,LLM01:2025 Prompt Injection,OWASP Gen AI Security Project,referentiel,2025 (OWASP Top 10 for LLM Applications 2025),https://genai.owasp.org/llmrisk/llm01-prompt-injection/,evaluation ; securite,2026-12-04,a_completer

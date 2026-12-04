@@ -1,0 +1,10 @@
+Service maintenance – Site industriel de démonstration
+Réf. note_technique_cavitation – v1 (2022-11)
+Note technique cavitation (scannée)
+Page 1 / 2
+Document synthétique – projet pédagogique MaintiDoc – EMSI 2026
+Note technique NT-07 – Cavitation des pompes centrifuges
+La cavitation apparaît lorsque la pression à l'entrée de la roue descend sous la pression de vapeur du liquide.
+Des bulles se forment puis implosent, provoquant bruit, vibrations et érosion de la roue.
+Condition à respecter : NPSH disponible ≥ NPSH requis + 0,5 m de marge.
+Figure 1.1 – Zone de fonctionnement à risque de cavitation (débit élevé)

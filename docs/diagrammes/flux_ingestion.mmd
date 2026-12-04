@@ -1,0 +1,18 @@
+%% nom: flux_ingestion
+flowchart LR
+  A["PDF et photos<br/>corpus/"] --> INV["inventaire.csv<br/>métadonnées, groupes"]
+  A --> S{"format ?"}
+  S -->|"pdf_texte"| X["Extraction PyMuPDF<br/>texte, tableaux, images"]
+  S -->|"pdf_scanne"| O["OCR local<br/>texte + position"]
+  S -->|"image"| IMG["Photo<br/>élément image"]
+  O --> D["Découpage<br/>passages, tableaux,<br/>figures, pages"]
+  X --> D
+  IMG --> D
+  INV --> M["Ajout des métadonnées<br/>document, version, page,<br/>élément, groupes"]
+  D --> M
+  M --> E1["Embeddings texte<br/>BGE-M3"]
+  M --> E2["Embeddings images<br/>encodeur CLIP"]
+  E1 --> Q[("Qdrant")]
+  E2 --> Q
+  M --> PG[("PostgreSQL")]
+  A -->|"originaux, rendus de pages, figures"| MI[("MinIO")]

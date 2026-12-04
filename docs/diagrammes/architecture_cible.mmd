@@ -1,0 +1,23 @@
+%% nom: architecture_cible
+flowchart TB
+  U["Technicien / responsable"] -->|"question + photo"| UI["Interface Streamlit"]
+  UI -->|"HTTP + jeton utilisateur"| API["API FastAPI<br/>[C1] authentification, groupes"]
+  API -->|"identité, groupes, requête"| ORCH["Orchestration LangGraph<br/>état, budgets, boucles"]
+  ORCH -->|"question + groupes"| RAG["Recherche documentaire LangChain<br/>texte BGE-M3 + images CLIP, fusion RRF"]
+  RAG <-->|"[C2] filtre groupe_acces AVANT recherche"| QD[("Qdrant<br/>index texte + index images")]
+  RAG -->|"candidats"| RR["Reranker multilingue<br/>(adapté en semaine 5)"]
+  RR -->|"extraits + figures"| ORCH
+  ORCH -->|"photo + extraits + figures"| VLM["Modèle vision-langage<br/>Qwen2.5-VL-7B (4 bits)"]
+  VLM -->|"réponse JSON"| VER["[C4] Vérification<br/>citations, format Pydantic"]
+  VER -->|"valide / à corriger"| ORCH
+  ORCH -->|"appel d'outil"| MCPC["Client MCP"]
+  MCPC <-->|"JSON-RPC"| MCPS["Serveur MCP maintenance<br/>[C6] autorisation à chaque appel"]
+  MCPS --> TK[("Historiques + tickets")]
+  ORCH -->|"brouillon de ticket"| HV{"[C5] Validation humaine"}
+  HV -->|"approval_token"| MCPC
+  API <-->|"[C3] contrôle à l'ouverture"| MINIO[("MinIO<br/>PDF, pages, figures")]
+  API <--> PG[("PostgreSQL<br/>métadonnées, journaux d'accès")]
+  ING["Ingestion<br/>PyMuPDF + OCR + découpage"] --> QD
+  ING --> PG
+  ING --> MINIO
+  ORCH -->|"réponse sourcée / clarification"| UI

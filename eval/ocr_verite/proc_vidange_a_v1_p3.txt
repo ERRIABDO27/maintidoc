@@ -1,0 +1,10 @@
+Service maintenance – Site industriel de démonstration
+Réf. proc_vidange_a_v1 – v1 (2023-06)
+Procédure de vidange du palier pompe A (v1)
+Page 3 / 3
+Document synthétique – projet pédagogique MaintiDoc – EMSI 2026
+Contrôle final et traçabilité
+• Noter la date, les heures de fonctionnement et la quantité d'huile dans l'ordre de travail.
+• Éliminer l'huile usagée dans la filière déchets dangereux du site.
+• Signaler toute présence de particules métalliques dans l'huile au responsable maintenance.
+Document rédigé par le service maintenance – version 1. Cette version sera revue après retour d'expérience.

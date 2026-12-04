@@ -1,0 +1,11 @@
+Service maintenance – Site industriel de démonstration
+Réf. note_technique_cavitation – v1 (2022-11)
+Note technique cavitation (scannée)
+Page 2 / 2
+Document synthétique – projet pédagogique MaintiDoc – EMSI 2026
+Symptômes et remèdes
+• Bruit caractéristique de gravier dans la volute.
+• Fluctuations de la pression de refoulement.
+• Vibrations large bande (voir guide de diagnostic vibratoire).
+• Remèdes : augmenter le niveau de bâche, réduire le débit, nettoyer la crépine d'aspiration, vérifier l'ouverture
+de la vanne V-101.

@@ -1,0 +1,242 @@
+[
+  {
+    "encodeur": "clip-multilingue",
+    "candidats": 38,
+    "chargement_s": 8.0,
+    "texte_fr": {
+      "succes@5": 0.538,
+      "mrr@10": 0.437,
+      "top3": {
+        "vue éclatée d'une pompe centrifuge avec repères numérotés": [
+          "photo_separateur_comp_b__p1__photo",
+          "photo_panneau_pompe_a__p1__photo",
+          "photo_panneau_comp_a__p1__photo"
+        ],
+        "courbe hauteur-débit et rendement d'une pompe": [
+          "manuel_pompe_b__p5__figure_5_1",
+          "manuel_pompe_a__p5__figure_5_1",
+          "proc_alignement_accouplement__p2__figure_2_1"
+        ],
+        "panneau de commande de pompe avec voyants et afficheur": [
+          "photo_separateur_comp_b__p1__photo",
+          "proc_vidange_huile_compresseur__p3__page",
+          "photo_plaque_pompe_a__p1__photo"
+        ],
+        "régulateur de compresseur avec trois voyants": [
+          "photo_separateur_comp_b__p1__photo",
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "manuel_pompe_a__p4__figure_4_1"
+        ],
+        "spectre vibratoire avec des pics de fréquence": [
+          "guide_diagnostic_vibrations__p2__figure_2_1",
+          "manuel_pompe_b__p8__figure_8_1",
+          "manuel_pompe_a__p8__figure_8_1"
+        ],
+        "schéma électrique d'armoire avec disjoncteur et contacteur": [
+          "photo_separateur_comp_b__p1__photo",
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "manuel_pompe_a__p4__figure_4_1"
+        ],
+        "schéma hydraulique d'une station de relevage avec bâche et vannes": [
+          "manuel_pompe_a__p4__figure_4_1",
+          "manuel_pompe_b__p4__figure_4_1",
+          "photo_separateur_comp_b__p1__photo"
+        ],
+        "coupe d'une garniture mécanique": [
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "manuel_pompe_a__p4__figure_4_1",
+          "manuel_pompe_b__p4__figure_4_1"
+        ],
+        "mesure de l'alignement d'un accouplement au comparateur": [
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "manuel_pompe_b__p5__figure_5_1",
+          "manuel_pompe_a__p5__figure_5_1"
+        ],
+        "réservoir séparateur avec vanne de purge": [
+          "photo_separateur_comp_b__p1__photo",
+          "manuel_pompe_a__p4__figure_4_1",
+          "manuel_pompe_b__p4__figure_4_1"
+        ],
+        "circuit air-huile d'un compresseur à vis": [
+          "photo_separateur_comp_b__p1__photo",
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "manuel_pompe_a__p4__figure_4_1"
+        ],
+        "graphique de tendance des mesures relevées lors des interventions": [
+          "historique_pompe_a__p2__figure_2_1",
+          "note_technique_cavitation__p1__page",
+          "historique_comp_b__p2__figure_2_1"
+        ],
+        "photo d'une plaque signalétique métallique": [
+          "photo_separateur_comp_b__p1__photo",
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "proc_vidange_huile_compresseur__p3__page"
+        ]
+      }
+    },
+    "photo": {
+      "succes@5": 1.0,
+      "mrr@10": 0.905,
+      "top3": {
+        "q_pompe_a_orange.jpg": [
+          "photo_panneau_pompe_a__p1__photo",
+          "photo_panneau_pompe_b__p1__photo",
+          "photo_panneau_comp_b__p1__photo"
+        ],
+        "q_pompe_b_rouge.jpg": [
+          "photo_panneau_pompe_a__p1__photo",
+          "photo_panneau_pompe_b__p1__photo",
+          "photo_panneau_comp_a__p1__photo"
+        ],
+        "q_comp_a_orange_fixe.jpg": [
+          "photo_panneau_comp_a__p1__photo",
+          "photo_panneau_comp_b__p1__photo",
+          "photo_panneau_pompe_b__p1__photo"
+        ],
+        "q_comp_b_orange_temp.jpg": [
+          "photo_panneau_comp_b__p1__photo",
+          "photo_panneau_comp_a__p1__photo",
+          "photo_panneau_pompe_b__p1__photo"
+        ],
+        "q_voyant_orange_gros_plan.jpg": [
+          "manuel_pompe_a__p8__figure_8_1",
+          "manuel_pompe_b__p8__figure_8_1",
+          "manuel_compresseur_a__p7__figure_7_1"
+        ],
+        "q_separateur.jpg": [
+          "photo_separateur_comp_b__p1__photo",
+          "photo_panneau_pompe_b__p1__photo",
+          "photo_panneau_comp_a__p1__photo"
+        ],
+        "q_plaque_pompe_a.jpg": [
+          "photo_plaque_pompe_a__p1__photo",
+          "photo_panneau_pompe_b__p1__photo",
+          "photo_panneau_pompe_a__p1__photo"
+        ]
+      }
+    },
+    "temps_image_ms": 6.9,
+    "temps_requete_texte_ms": 7.0,
+    "gpu_pic_mo": 1159
+  },
+  {
+    "encodeur": "siglip2",
+    "candidats": 38,
+    "chargement_s": 4.6,
+    "texte_fr": {
+      "succes@5": 0.846,
+      "mrr@10": 0.756,
+      "top3": {
+        "vue éclatée d'une pompe centrifuge avec repères numérotés": [
+          "proc_vidange_a_v2__p2__figure_2_1",
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "manuel_pompe_b__p4__figure_4_1"
+        ],
+        "courbe hauteur-débit et rendement d'une pompe": [
+          "manuel_pompe_a__p5__figure_5_1",
+          "manuel_pompe_b__p5__figure_5_1",
+          "note_technique_cavitation__p1__page"
+        ],
+        "panneau de commande de pompe avec voyants et afficheur": [
+          "manuel_pompe_a__p8__figure_8_1",
+          "manuel_pompe_b__p8__figure_8_1",
+          "manuel_compresseur_a__p7__figure_7_1"
+        ],
+        "régulateur de compresseur avec trois voyants": [
+          "proc_purge_separateur_b__p2__figure_2_1",
+          "manuel_compresseur_b__p4__figure_4_1",
+          "schema_circuit_air_huile_b__p1__figure_1_1"
+        ],
+        "spectre vibratoire avec des pics de fréquence": [
+          "guide_diagnostic_vibrations__p2__figure_2_1",
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "proc_garniture_mecanique__p2__figure_2_1"
+        ],
+        "schéma électrique d'armoire avec disjoncteur et contacteur": [
+          "photo_separateur_comp_b__p1__photo",
+          "proc_purge_separateur_b__p2__figure_2_1",
+          "manuel_pompe_a__p8__figure_8_1"
+        ],
+        "schéma hydraulique d'une station de relevage avec bâche et vannes": [
+          "proc_purge_separateur_b__p2__figure_2_1",
+          "proc_vidange_a_v2__p2__figure_2_1",
+          "photo_separateur_comp_b__p1__photo"
+        ],
+        "coupe d'une garniture mécanique": [
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "manual_pump_seal_en__p2__figure_2_1",
+          "proc_garniture_mecanique__p2__figure_2_1"
+        ],
+        "mesure de l'alignement d'un accouplement au comparateur": [
+          "proc_alignement_accouplement__p2__figure_2_1",
+          "manual_pump_seal_en__p2__figure_2_1",
+          "proc_garniture_mecanique__p2__figure_2_1"
+        ],
+        "réservoir séparateur avec vanne de purge": [
+          "proc_purge_separateur_b__p2__figure_2_1",
+          "photo_separateur_comp_b__p1__photo",
+          "proc_vidange_a_v2__p2__figure_2_1"
+        ],
+        "circuit air-huile d'un compresseur à vis": [
+          "manuel_compresseur_b__p4__figure_4_1",
+          "schema_circuit_air_huile_b__p1__figure_1_1",
+          "manuel_compresseur_a__p4__figure_4_1"
+        ],
+        "graphique de tendance des mesures relevées lors des interventions": [
+          "historique_pompe_a__p2__figure_2_1",
+          "historique_comp_a__p2__figure_2_1",
+          "historique_comp_b__p2__figure_2_1"
+        ],
+        "photo d'une plaque signalétique métallique": [
+          "photo_plaque_pompe_a__p1__photo",
+          "photo_separateur_comp_b__p1__photo",
+          "photo_panneau_comp_a__p1__photo"
+        ]
+      }
+    },
+    "photo": {
+      "succes@5": 1.0,
+      "mrr@10": 1.0,
+      "top3": {
+        "q_pompe_a_orange.jpg": [
+          "photo_panneau_pompe_a__p1__photo",
+          "photo_panneau_pompe_b__p1__photo",
+          "manuel_pompe_a__p8__figure_8_1"
+        ],
+        "q_pompe_b_rouge.jpg": [
+          "photo_panneau_pompe_b__p1__photo",
+          "photo_panneau_pompe_a__p1__photo",
+          "manuel_pompe_a__p8__figure_8_1"
+        ],
+        "q_comp_a_orange_fixe.jpg": [
+          "photo_panneau_comp_a__p1__photo",
+          "photo_panneau_comp_b__p1__photo",
+          "manuel_compresseur_a__p7__figure_7_1"
+        ],
+        "q_comp_b_orange_temp.jpg": [
+          "photo_panneau_comp_b__p1__photo",
+          "photo_panneau_comp_a__p1__photo",
+          "manuel_compresseur_a__p7__figure_7_1"
+        ],
+        "q_voyant_orange_gros_plan.jpg": [
+          "photo_panneau_comp_b__p1__photo",
+          "photo_panneau_comp_a__p1__photo",
+          "photo_separateur_comp_b__p1__photo"
+        ],
+        "q_separateur.jpg": [
+          "photo_separateur_comp_b__p1__photo",
+          "photo_panneau_comp_b__p1__photo",
+          "photo_panneau_comp_a__p1__photo"
+        ],
+        "q_plaque_pompe_a.jpg": [
+          "photo_plaque_pompe_a__p1__photo",
+          "photo_panneau_pompe_b__p1__photo",
+          "photo_panneau_pompe_a__p1__photo"
+        ]
+      }
+    },
+    "temps_image_ms": 9.5,
+    "temps_requete_texte_ms": 6.6,
+    "gpu_pic_mo": 1560
+  }
+]

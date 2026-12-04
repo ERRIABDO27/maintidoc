@@ -1,0 +1,12 @@
+Service maintenance – Site industriel de démonstration
+Réf. proc_vidange_huile_compresseur – v1.0 (2023-02)
+Vidange d'huile compresseurs AV (scannée)
+Page 2 / 3
+Document synthétique – projet pédagogique MaintiDoc – EMSI 2026
+Déroulement
+• 1. Faire tourner 10 minutes pour fluidifier l'huile, puis arrêter et consigner.
+• 2. Fermer la vanne de sortie et attendre 0 bar au réservoir séparateur.
+• 3. Ouvrir le bouchon de remplissage puis la vanne de vidange ; récupérer l'huile usagée.
+• 4. Remplacer le filtre à huile (FH-15 ou FH-30) ; huiler le joint neuf.
+• 5. Refermer la vanne de vidange, remplir jusqu'au repère MAX du voyant.
+• 6. Démarrer 5 minutes, arrêter, recontrôler le niveau et compléter si nécessaire.

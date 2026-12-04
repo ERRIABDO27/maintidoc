@@ -1,0 +1,20 @@
+%% nom: flux_ticket
+sequenceDiagram
+  autonumber
+  actor U as Utilisateur
+  participant G as LangGraph
+  participant UI as Interface
+  participant M as Serveur MCP
+  G->>G: préparer le brouillon (equipment_id, titre, description)
+  G->>UI: interruption : afficher le contenu exact
+  U->>UI: approuve
+  UI->>G: approbation = signature(utilisateur, empreinte du contenu, échéance)
+  G->>M: create_ticket(..., approval_token)
+  M->>M: C6 droits + jeton valide + empreinte identique
+  alt contenu modifié ou jeton absent/expiré
+    M-->>G: refus → nouvelle validation requise
+  else clé d'idempotence déjà vue
+    M-->>G: ticket existant renvoyé (pas de doublon)
+  else OK
+    M-->>G: ticket créé (n°)
+  end

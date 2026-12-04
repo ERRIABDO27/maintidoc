@@ -1,0 +1,27 @@
+Service maintenance – Site industriel de démonstration
+Réf. proc_vidange_a_v1 – v1 (2023-06)
+Procédure de vidange du palier pompe A (v1)
+Page 1 / 3
+Document synthétique – projet pédagogique MaintiDoc – EMSI 2026
+Procédure P-VID-A – Vidange de l'huile du palier – pompe CP-50
+(POMPE-A-01)
+Rubrique
+Contenu
+Version
+v1 – juin 2023
+Équipement
+POMPE-A-01
+Durée estimée
+1 h 30
+Intervenants
+1 technicien pompes
+Tableau 1.1 – Identification
+Objet
+Remplacer l'huile du palier de la pompe CP-50 afin de garantir la lubrification des roulements.
+Périodicité
+Toutes les 2000 heures de fonctionnement ou tous les 6 mois.
+Équipements de protection
+• Gants nitrile
+• Lunettes de sécurité
+• Bac de rétention 2 L
+Consigner la pompe avant intervention (fiche de consignation pompes).

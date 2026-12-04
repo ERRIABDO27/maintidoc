@@ -1,0 +1,31 @@
+# Services de stockage MaintiDoc (livrable 2). Les identifiants viennent de .env (voir .env.example).
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.3
+    ports: ["6333:6333"]
+    volumes: ["qdrant_data:/qdrant/storage"]
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-maintidoc}
+      POSTGRES_USER: ${POSTGRES_USER:-maintidoc}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?définir POSTGRES_PASSWORD dans .env}
+    ports: ["5432:5432"]
+    volumes: ["pg_data:/var/lib/postgresql/data"]
+
+  minio:
+    # L'image officielle minio/minio a été retirée de Docker Hub : build Chainguard de MinIO
+    # (RELEASE.2026-11-23, AGPLv3), figée par empreinte pour la reproductibilité.
+    image: cgr.dev/chainguard/minio@sha256:33c0bd052ced5ed23feb802e08c43dc241129ceeccec4182be87fdfb7cccfcf7
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ACCESS_KEY:?définir MINIO_ACCESS_KEY dans .env}
+      MINIO_ROOT_PASSWORD: ${MINIO_SECRET_KEY:?définir MINIO_SECRET_KEY dans .env}
+    ports: ["9000:9000", "9001:9001"]
+    volumes: ["minio_data:/data"]
+
+volumes:
+  qdrant_data:
+  pg_data:
+  minio_data:

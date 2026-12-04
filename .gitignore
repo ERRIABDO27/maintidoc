@@ -1,0 +1,16 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Données générées / volumineuses
+data/
+livrables/
+.cache/
+*.zip

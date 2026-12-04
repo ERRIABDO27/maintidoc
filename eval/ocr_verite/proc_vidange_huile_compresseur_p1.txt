@@ -1,0 +1,10 @@
+Service maintenance – Site industriel de démonstration
+Réf. proc_vidange_huile_compresseur – v1.0 (2023-02)
+Vidange d'huile compresseurs AV (scannée)
+Page 1 / 3
+Document synthétique – projet pédagogique MaintiDoc – EMSI 2026
+Procédure C-VID – Vidange d'huile des compresseurs AV-15 et AV-30
+Périodicité : 4000 heures ou 12 mois. Huile : Pneumalis Lub-46 (ISO VG 46) exclusivement. Quantités : 6 L pour
+l'AV-15 (COMP-A-01), 12 L pour l'AV-30 (COMP-B-02). Le filtre à huile est remplacé à chaque vidange.
+Vidanger machine tiède (40 à 60 °C) et décompressée : l'huile chaude sous pression provoque des brûlures
+graves.

@@ -1,0 +1,13 @@
+%% nom: planning
+gantt
+  dateFormat YYYY-MM-DD
+  axisFormat %d/%m
+  section RAG
+  Ingestion + index + recherche :a1, 2026-11-23, 7d
+  VLM + citations               :a2, after a1, 7d
+  section Agent
+  LangGraph + MCP + approbation :a3, after a2, 7d
+  section Évaluation
+  Reranker + évaluation + injection :a4, after a3, 7d
+  section Livraison
+  Déploiement + soutenance      :a5, after a4, 7d

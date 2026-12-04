@@ -1,0 +1,142 @@
+[
+  {
+    "outil": "easyocr",
+    "pages": 8,
+    "cer_ligne": 0.1462,
+    "cer_strict": 0.4415,
+    "rappel_mots": 0.8795,
+    "nombres_retrouves": 0.9883,
+    "temps_par_page_s": 1.138,
+    "chargement_s": 2.5,
+    "ram_mo": 759,
+    "gpu_pic_mo": 4000,
+    "detail": [
+      {
+        "page": "proc_vidange_a_v1_p1",
+        "cer_ligne": 0.1214,
+        "cer_strict": 0.3412,
+        "rappel_mots": 0.892,
+        "nombres": "21/21"
+      },
+      {
+        "page": "proc_vidange_a_v1_p2",
+        "cer_ligne": 0.1549,
+        "cer_strict": 0.2848,
+        "rappel_mots": 0.898,
+        "nombres": "28/29"
+      },
+      {
+        "page": "proc_vidange_a_v1_p3",
+        "cer_ligne": 0.1375,
+        "cer_strict": 0.4107,
+        "rappel_mots": 0.876,
+        "nombres": "9/9"
+      },
+      {
+        "page": "note_technique_cavitation_p1",
+        "cer_ligne": 0.1488,
+        "cer_strict": 0.6309,
+        "rappel_mots": 0.89,
+        "nombres": "9/9"
+      },
+      {
+        "page": "note_technique_cavitation_p2",
+        "cer_ligne": 0.1874,
+        "cer_strict": 0.4798,
+        "rappel_mots": 0.845,
+        "nombres": "7/7"
+      },
+      {
+        "page": "proc_vidange_huile_compresseur_p1",
+        "cer_ligne": 0.1808,
+        "cer_strict": 0.4667,
+        "rappel_mots": 0.861,
+        "nombres": "20/20"
+      },
+      {
+        "page": "proc_vidange_huile_compresseur_p2",
+        "cer_ligne": 0.0722,
+        "cer_strict": 0.3485,
+        "rappel_mots": 0.927,
+        "nombres": "16/17"
+      },
+      {
+        "page": "proc_vidange_huile_compresseur_p3",
+        "cer_ligne": 0.1667,
+        "cer_strict": 0.5698,
+        "rappel_mots": 0.846,
+        "nombres": "7/7"
+      }
+    ]
+  },
+  {
+    "outil": "rapidocr",
+    "pages": 8,
+    "cer_ligne": 0.2396,
+    "cer_strict": 0.5099,
+    "rappel_mots": 0.3301,
+    "nombres_retrouves": 0.9305,
+    "temps_par_page_s": 3.574,
+    "chargement_s": 0.7,
+    "ram_mo": 71,
+    "gpu_pic_mo": 9,
+    "detail": [
+      {
+        "page": "proc_vidange_a_v1_p1",
+        "cer_ligne": 0.1687,
+        "cer_strict": 0.3794,
+        "rappel_mots": 0.425,
+        "nombres": "21/21"
+      },
+      {
+        "page": "proc_vidange_a_v1_p2",
+        "cer_ligne": 0.2538,
+        "cer_strict": 0.3715,
+        "rappel_mots": 0.293,
+        "nombres": "29/29"
+      },
+      {
+        "page": "proc_vidange_a_v1_p3",
+        "cer_ligne": 0.2504,
+        "cer_strict": 0.5058,
+        "rappel_mots": 0.124,
+        "nombres": "9/9"
+      },
+      {
+        "page": "note_technique_cavitation_p1",
+        "cer_ligne": 0.2192,
+        "cer_strict": 0.7512,
+        "rappel_mots": 0.363,
+        "nombres": "8/9"
+      },
+      {
+        "page": "note_technique_cavitation_p2",
+        "cer_ligne": 0.2448,
+        "cer_strict": 0.5222,
+        "rappel_mots": 0.197,
+        "nombres": "5/7"
+      },
+      {
+        "page": "proc_vidange_huile_compresseur_p1",
+        "cer_ligne": 0.4083,
+        "cer_strict": 0.5106,
+        "rappel_mots": 0.366,
+        "nombres": "18/20"
+      },
+      {
+        "page": "proc_vidange_huile_compresseur_p2",
+        "cer_ligne": 0.1344,
+        "cer_strict": 0.4324,
+        "rappel_mots": 0.427,
+        "nombres": "16/17"
+      },
+      {
+        "page": "proc_vidange_huile_compresseur_p3",
+        "cer_ligne": 0.237,
+        "cer_strict": 0.6064,
+        "rappel_mots": 0.446,
+        "nombres": "7/7"
+      }
+    ]
+  }
+]
